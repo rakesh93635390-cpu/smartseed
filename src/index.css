@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatLeaf {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.login-panel {
+  animation: fadeUp 0.8s ease-out;
+}
+
+.login-leaf {
+  animation: floatLeaf 3s ease-in-out infinite;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slowZoom {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.08);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.8s ease-out forwards;
+}
+
+.animate-slow-zoom {
+  animation: slowZoom 15s ease-in-out infinite alternate;
+}
+
+@keyframes floatSeed {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.animate-float-seed {
+  animation: floatSeed 3s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.smartseed-order-show {
+  animation: orderPop 0.6s ease-out !important;
+  border-radius: 24px !important;
+}
+
+.smartseed-order-hide {
+  animation: orderHide 0.3s ease-in !important;
+}
+
+@keyframes orderPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.5) translateY(40px);
+  }
+
+  60% {
+    opacity: 1;
+    transform: scale(1.05) translateY(-5px);
+  }
+
+  100% {
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes orderHide {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+}
+/* Ai */
+
+.ai-markdown h1,
+.ai-markdown h2,
+.ai-markdown h3 {
+  font-weight: 700;
+  margin-top: 18px;
+  margin-bottom: 10px;
+}
+
+.ai-markdown h3 {
+  font-size: 18px;
+}
+
+.ai-markdown p {
+  margin-bottom: 14px;
+  line-height: 1.7;
+}
+
+.ai-markdown ul,
+.ai-markdown ol {
+  margin-top: 8px;
+  margin-bottom: 14px;
+  padding-left: 24px;
+}
+
+.ai-markdown li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.ai-markdown strong {
+  font-weight: 700;
+}
+
+.ai-markdown hr {
+  margin: 18px 0;
+  border: 0;
+  border-top: 1px solid #e5e7eb;
+}
