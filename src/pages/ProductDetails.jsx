@@ -38,7 +38,7 @@ const ProductDetails = () => {
         setError("");
 
         const response = await fetch(
-          `http://localhost:5000/api/products/${id}`
+          `${import.meta.env.VITE_API_URL}/api/products/${id}`
         );
 
         if (!response.ok) {
@@ -69,7 +69,7 @@ const ProductDetails = () => {
       setLikeLoading(true);
 
       const response = await fetch(
-        `http://localhost:5000/api/products/${product.id}/like`,
+       `${import.meta.env.VITE_API_URL}/api/products/${product.id}/like`,
         {
           method: "POST",
         }

@@ -18,7 +18,7 @@ const SeasonRecommendation = () => {
         setError("");
 
         const response = await fetch(
-          "http://localhost:5000/api/products/recommendations"
+          `${import.meta.env.VITE_API_URL}/api/products/recommendations`
         );
 
         if (!response.ok) {
