@@ -1,16 +1,63 @@
-# React + Vite
+🌱 SmartSeed AI – Smart Gardening & Plant Shopping Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📌 Project Description
 
-Currently, two official plugins are available:
+SmartSeed AI is a smart gardening and e-commerce web application designed to help users explore seeds, plants, and gardening products. It provides an easy-to-use platform for shopping and managing gardening-related activities with an integrated AI Assistant.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🚀 Features
 
-## React Compiler
+- 🌱 Browse Seeds and Plants
+- 🛒 Shopping Cart
+- 📦 Product Details
+- 💳 Checkout System
+- 📋 Order Management
+- 🔐 User Login and Registration
+- 👤 User Profile Management
+- 🤖 AI Assistant
+- 📱 Responsive User Interface
+- ℹ️ About Page
+- ❌ 404 Error Page
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+Frontend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- HTML5
+- CSS3
+- JavaScript
+
+Backend
+
+- Node.js
+- Express.js
+
+Database
+
+- PostgreSQL (planned/configuration-dependent; verify actual implementation)
+
+📂 Project Structure
+
+smartseeds/
+├── public/
+├── src/
+├── package.json
+└── backend/
+
+⚙️ Installation and Setup
+
+1. Clone the repository.
+2. Navigate to the project folder.
+3. Install frontend dependencies using "npm install".
+4. Configure the backend and environment variables.
+5. Start the frontend and backend using their respective start scripts.
+
+🎯 Project Goal
+
+To make gardening and plant shopping easier through a user-friendly web platform with AI-powered assistance.
+
+👨‍💻 Developer
+
+Rakesh B
+
+GitHub: https://github.com/rakesh93635390-cpu
